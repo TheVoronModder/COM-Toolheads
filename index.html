@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1211">
+  <meta name="description" content="COM Toolheads — a collection of center-of-mass-focused 3D printer toolheads, CAD resources, and engineering tools by TheVoronModder.">
+  <title>COM Toolheads — Engineered Around the Mass</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0f0e;
+      --panel: #101714;
+      --panel-light: #151f1a;
+      --text: #e9efeb;
+      --muted: #a5b4ac;
+      --line: #2b3932;
+      --green: #79e2a7;
+      --deep-green: #143b27;
+      --max: 1180px;
+      --mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+      --sans: Inter, "Segoe UI", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.55; }
+    a { color: inherit; text-decoration: none; }
+    button, input { font: inherit; }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+    ::selection { color: #07120c; background: var(--green); }
+    .wrap { width: min(var(--max), calc(100% - 64px)); margin: 0 auto; }
+    .site-header { position: sticky; top: 0; z-index: 10; background: rgba(11,15,14,.97); border-bottom: 1px solid var(--line); }
+    .nav { display: flex; align-items: center; justify-content: space-between; min-height: 75px; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-size: 15px; font-weight: 800; text-transform: uppercase; letter-spacing: -.015em; white-space: nowrap; }
+    .brand-mark { display: inline-flex; align-items: center; justify-content: center; width: 43px; height: 32px; border: 1px solid var(--green); color: var(--green); font-family: var(--mono); font-size: 13px; font-weight: 800; letter-spacing: -.08em; transform: skewX(-8deg); }
+    .brand-mark span { transform: skewX(8deg); }
+    .nav-links { display: flex; align-items: center; gap: 30px; font-size: 13px; font-weight: 650; color: var(--muted); }
+    .nav-links a:hover { color: var(--green); }
+    .nav-github { color: var(--text) !important; border: 1px solid var(--line); padding: 10px 17px; }
+    .nav-github:hover { border-color: var(--green); }
+    .menu-toggle { display: none; border: 1px solid var(--line); background: var(--panel); color: var(--text); padding: 9px 14px; cursor: pointer; font-size: 13px; }
+    .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); background: radial-gradient(ellipse at 100% 0%, #173c28 0%, #101b15 32%, #0b0f0e 70%); }
+    .hero-inner { display: grid; grid-template-columns: 1.55fr 1fr; gap: 50px; min-height: 565px; align-items: center; padding: 80px 0 86px; }
+    .eyebrow { color: var(--green); font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+    .hero h1 { font-size: clamp(60px, 8.7vw, 118px); line-height: .85; letter-spacing: -.088em; text-transform: uppercase; font-weight: 900; margin: 26px 0 30px; }
+    .hero h1 span { display: block; color: var(--green); }
+    .hero h1 .outline { color: var(--text); }
+    .hero p { color: #b5c3bb; max-width: 570px; margin: 0; font-size: clamp(16px, 1.4vw, 19px); }
+    .hero-buttons { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 34px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 13px; min-height: 46px; padding: 13px 21px; font-size: 13px; font-weight: 750; letter-spacing: .02em; border: 1px solid transparent; cursor: pointer; transition: background .18s, border-color .18s, color .18s, transform .18s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--green); color: #08140d; }
+    .btn-primary:hover { background: #a1f4c3; }
+    .btn-secondary { border-color: #506359; background: transparent; color: var(--text); }
+    .btn-secondary:hover { color: var(--green); border-color: var(--green); }
+    .arrow { font-family: var(--mono); font-size: 17px; line-height: 1; }
+    .hero-side { display: flex; flex-direction: column; align-self: stretch; justify-content: center; min-width: 0; border-left: 1px solid #3b5345; padding-left: 34px; }
+    .hero-side h2 { color: var(--text); font-weight: 800; font-size: clamp(23px, 3vw, 40px); letter-spacing: -.055em; line-height: 1.14; margin: 13px 0 18px; }
+    .principles { margin: 0; padding: 0; list-style: none; }
+    .principles li { display: flex; align-items: center; gap: 14px; border-top: 1px solid #34483b; padding: 16px 0; color: #c6d2ca; font-size: 14px; }
+    .principles li::before { content: "/"; color: var(--green); font-family: var(--mono); font-weight: 800; }
+    .section { padding: 88px 0; scroll-margin-top: 90px; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 25px; margin-bottom: 28px; }
+    .section-head h2, .resource h2, .calculator h2 { margin: 8px 0 0; font-weight: 850; letter-spacing: -.055em; font-size: clamp(34px, 4vw, 56px); line-height: 1.04; }
+    .section-head p { margin: 0; color: var(--muted); max-width: 370px; font-size: 14px; }
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .project { min-width: 0; position: relative; display: flex; flex-direction: column; min-height: 270px; padding: 30px 27px 25px; background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--accent); }
+    .project:hover { background: var(--panel-light); border-right-color: var(--accent); border-bottom-color: var(--accent); border-left-color: var(--accent); }
+    .sb { --accent: #79e2a7; }
+    .sus { --accent: #74c8c1; }
+    .project h3 { margin: 0 0 7px; font-size: clamp(34px, 4.5vw, 59px); letter-spacing: -.075em; font-weight: 900; line-height: 1.08; }
+    .project .subtitle { margin: 0 0 18px; color: var(--accent); text-transform: uppercase; font-family: var(--mono); font-size: 11px; letter-spacing: .05em; font-weight: 700; }
+    .project .desc { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+    .project .link { margin-top: auto; padding-top: 17px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; color: var(--text); font-weight: 700; font-size: 13px; }
+    .project .link:hover { color: var(--accent); }
+    .project .link .arrow { color: var(--accent); }
+    .resource-band { background: #111a15; border-block: 1px solid var(--line); }
+    .resource { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 35px; padding: 47px 0; }
+    .resource h2 { font-size: clamp(31px, 3.7vw, 47px); }
+    .resource p { color: var(--muted); max-width: 690px; margin: 12px 0 0; }
+    .calc-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 65px; align-items: start; }
+    .calculator p { color: var(--muted); margin: 19px 0 24px; max-width: 490px; }
+    .formula { color: var(--green); background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--green); padding: 15px 17px; font: 13px/1.65 var(--mono); overflow-wrap: anywhere; }
+    .calc-panel { background: var(--panel); border: 1px solid var(--line); padding: 28px; }
+    .calc-fields { display: grid; gap: 17px; }
+    .calc-fields label { display: block; font-weight: 700; font-size: 13px; margin-bottom: 6px; }
+    .input-wrap { position: relative; }
+    .input-wrap input { width: 100%; height: 46px; border: 1px solid #405047; background: #0b110e; color: var(--text); border-radius: 0; padding: 10px 72px 10px 13px; font: 16px var(--mono); }
+    .input-wrap input::placeholder { color: #687b6e; }
+    .input-wrap .unit { position: absolute; right: 13px; top: 50%; transform: translateY(-50%); color: var(--muted); font: 12px var(--mono); pointer-events: none; }
+    .calc-actions { display: flex; gap: 12px; margin-top: 22px; }
+    .calc-actions .btn-primary { flex: 1; }
+    .calculation-result { margin-top: 22px; padding: 17px 20px; background: #132c1e; border: 1px solid #315941; }
+    .calculation-result .result-label { font-size: 12px; color: #b4d5c1; font-weight: 650; }
+    .calculation-result output { display: block; font: 800 clamp(29px, 4vw, 42px)/1.15 var(--mono); color: var(--green); margin-top: 5px; overflow-wrap: anywhere; }
+    .calculation-result .unit-small { font-size: 14px; font-weight: 500; }
+    .error { color: #ffb9a7; font-size: 13px; margin: 10px 0 0; }
+    .error:empty { display: none; }
+    .footer { border-top: 1px solid var(--line); padding: 29px 0; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 20px; }
+    .footer-links a:hover { color: var(--green); }
+    @media (max-width: 960px) {
+      .hero-inner { grid-template-columns: 1.2fr 1fr; gap: 26px; min-height: 510px; }
+      .hero-side { padding-left: 22px; }
+      .calc-layout { gap: 32px; }
+      .project { padding: 24px 19px; }
+    }
+    @media (max-width: 740px) {
+      .wrap { width: calc(100% - 36px); }
+      .nav { min-height: 65px; }
+      .menu-toggle { display: inline-block; }
+      .nav-links { position: absolute; top: 65px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: 0 18px 18px; border-bottom: 1px solid var(--line); background: var(--bg); display: none; }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 12px; border-top: 1px solid var(--line); }
+      .nav-github { margin-top: 8px; }
+      .hero-inner { grid-template-columns: 1fr; min-height: 0; padding: 67px 0 40px; gap: 40px; }
+      .hero h1 { font-size: clamp(58px, 14vw, 99px); }
+      .hero-side { border-left: 0; border-top: 1px solid #3b5345; padding: 24px 0 0; }
+      .principles li:last-child { padding-bottom: 0; }
+      .section { padding: 61px 0; }
+      .section-head { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .project-grid { grid-template-columns: 1fr; }
+      .project { min-height: 228px; }
+      .resource, .calc-layout { grid-template-columns: 1fr; gap: 22px; }
+      .resource { padding: 36px 0; }
+      .resource .btn { justify-self: start; }
+      .calc-panel { padding: 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+      .btn:hover { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="COM Toolheads home"><span class="brand-mark"><span>COM</span></span> TOOLHEADS</a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+        <a href="#collection">Collection</a>
+        <a href="#cad">CAD Library</a>
+        <a href="#calculator">Calculator</a>
+        <a class="nav-github" href="https://github.com/TheVoronModder" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div>
+          <div class="eyebrow">A collection by TheVoronModder</div>
+          <h1 id="hero-title"><span class="outline">COM</span><span>TOOLHEADS</span></h1>
+          <p>Engineered around the center of mass. A collection of performance-focused toolheads for CoreXY printers — designed with balance, packaging, and serviceability in mind.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#collection">Explore the collection <span class="arrow" aria-hidden="true">↓</span></a>
+            <a class="btn btn-secondary" href="https://github.com/TheVoronModder/COM-Construct" target="_blank" rel="noopener noreferrer">Browse CAD <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="hero-side" aria-label="Design principles">
+          <div class="eyebrow">Design philosophy</div>
+          <h2>Mass where it matters.</h2>
+          <ul class="principles">
+            <li>Center-of-mass-focused architecture</li>
+            <li>Compact, modular mechanical design</li>
+            <li>Practical cooling and extrusion integration</li>
+            <li>CAD-first development and iteration</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section wrap" id="collection" aria-labelledby="collection-title">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">The collection</div>
+          <h2 id="collection-title">Choose your architecture.</h2>
+        </div>
+        <p>Different toolhead platforms, one shared approach to motion-system design.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project sb">
+          <h3>SB-COM</h3>
+          <p class="subtitle">Stealth Burner COM</p>
+          <p class="desc">A Stealthburner-inspired platform with center-of-mass-conscious packaging and a focus on practical Voron integration.</p>
+          <a class="link" href="https://github.com/TheVoronModder/SB-COM" target="_blank" rel="noopener noreferrer">View project on GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project sus">
+          <h3>SUS-COM</h3>
+          <p class="subtitle">Compact toolhead platform</p>
+          <p class="desc">A faceted, compact architecture focused on modular integration, direct extrusion and accessible component packaging.</p>
+          <a class="link" href="https://github.com/TheVoronModder/COM-Construct" target="_blank" rel="noopener noreferrer">Explore the CAD collection <span class="arrow" aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="resource-band" id="cad" aria-labelledby="cad-title">
+      <div class="wrap resource">
+        <div>
+          <div class="eyebrow">COM-Construct</div>
+          <h2 id="cad-title">CAD. Lots of CAD.</h2>
+          <p>Explore the component repository for your own toolhead projects and CAD assemblies. Use COM-Construct with your preferred modeling workflow.</p>
+        </div>
+        <a class="btn btn-primary" href="https://github.com/TheVoronModder/COM-Construct" target="_blank" rel="noopener noreferrer">Open COM-Construct <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section wrap calculator" id="calculator" aria-labelledby="calc-title">
+      <div class="calc-layout">
+        <div>
+          <div class="eyebrow">Engineering utility</div>
+          <h2 id="calc-title">Density &amp; mass calculator.</h2>
+          <p>Account for a real measured component mass when assigning density to a simplified solid in CAD. Keep the geometry unchanged and calculate the effective density for your mass-properties study.</p>
+          <div class="formula">New density = Current density × (Target mass ÷ Current mass)</div>
+          <p style="font-size:13px">This adjusts total mass through a uniform density; it does not reproduce the internal mass distribution or guarantee an accurate center of mass.</p>
+          <a class="btn btn-secondary" href="https://thevoronmodder.github.io/SB-COM/" target="_blank" rel="noopener noreferrer">Original calculator <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <form id="mass-form" class="calc-panel" novalidate>
+          <div class="calc-fields">
+            <div>
+              <label for="density">Current density</label>
+              <div class="input-wrap"><input id="density" type="number" inputmode="decimal" min="0" step="any" placeholder="6.020" required><span class="unit">g/cm³</span></div>
+            </div>
+            <div>
+              <label for="current-mass">Current CAD mass</label>
+              <div class="input-wrap"><input id="current-mass" type="number" inputmode="decimal" min="0" step="any" placeholder="11.434" required><span class="unit">g</span></div>
+            </div>
+            <div>
+              <label for="target-mass">Target measured mass</label>
+              <div class="input-wrap"><input id="target-mass" type="number" inputmode="decimal" min="0" step="any" placeholder="4.000" required><span class="unit">g</span></div>
+            </div>
+          </div>
+          <div class="calc-actions">
+            <button type="submit" class="btn btn-primary">Calculate</button>
+            <button type="reset" class="btn btn-secondary">Clear</button>
+          </div>
+          <p class="error" id="calc-error" role="alert"></p>
+          <div class="calculation-result">
+            <div class="result-label">New effective density</div>
+            <output id="result" for="density current-mass target-mass" aria-live="polite">—</output>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>COM Toolheads · TheVoronModder</span>
+      <div class="footer-links">
+        <a href="https://github.com/TheVoronModder" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/TheVoronModder/COM-Construct" target="_blank" rel="noopener noreferrer">COM-Construct</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menu = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav-links');
+    menu.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      menu.setAttribute('aria-expanded', String(open));
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menu.setAttribute('aria-expanded', 'false');
+    }));
+
+    const form = document.getElementById('mass-form');
+    const density = document.getElementById('density');
+    const current = document.getElementById('current-mass');
+    const target = document.getElementById('target-mass');
+    const result = document.getElementById('result');
+    const error = document.getElementById('calc-error');
+
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const fields = [density, current, target];
+      const numbers = fields.map(input => input.valueAsNumber);
+      const invalid = numbers.findIndex(value => !Number.isFinite(value) || value <= 0);
+      if (invalid !== -1) {
+        error.textContent = 'Enter a valid value greater than zero in each field.';
+        result.textContent = '—';
+        fields[invalid].focus();
+        return;
+      }
+      const adjusted = numbers[0] * (numbers[2] / numbers[1]);
+      if (!Number.isFinite(adjusted) || adjusted <= 0) {
+        error.textContent = 'The calculated density falls outside the supported numeric range.';
+        result.textContent = '—';
+        return;
+      }
+      error.textContent = '';
+      const formatted = adjusted >= 0.0001 && adjusted < 1000000
+        ? Number(adjusted.toPrecision(7)).toString()
+        : adjusted.toExponential(5);
+      result.replaceChildren(document.createTextNode(formatted + ' '));
+      const units = document.createElement('span');
+      units.className = 'unit-small';
+      units.textContent = 'g/cm³';
+      result.append(units);
+    });
+    form.addEventListener('reset', () => {
+      result.textContent = '—';
+      error.textContent = '';
+    });
+  </script>
+</body>
+</html>
