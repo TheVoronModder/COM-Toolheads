@@ -1,0 +1,7 @@
+﻿id,component,category,mass_g,evidence,source_details,material,density_g_cm3,part_number,revision,fusion_file
+com-backplate,Backplate,Structural,59.40,reported,Previously reported; method not yet documented,,,,,
+com-orbiter-faceplate,Orbiter faceplate,Extruder,17.66,reported,Previously reported; method not yet documented,,,,,
+com-rapido-x-housing,Rapido X housing,Hotend,23.50,reported,Previously reported; method not yet documented,,,,,
+com-filamatrix-kyle,Filamatrix - Kyle,Extruder,5.94,reported,Previously reported; method not yet documented,,,,,
+com-spacer,Spacer,Hardware,1.54,reported,Previously reported; method not yet documented,,,,,
+com-o2-auto-tensioner,O2 Auto Tensioner,Extruder,3.45,reported,Previously reported; method not yet documented,,,,,

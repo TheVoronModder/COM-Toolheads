@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c1211">
-  <meta name="description" content="COM Toolheads — a collection of center-of-mass-focused 3D printer toolheads, CAD resources, and engineering tools by TheVoronModder.">
+  <meta name="description" content="COM Toolheads — a collection of center-of-mass-focused 3D printer toolheads, CAD resources, component weights, and engineering tools by TheVoronModder.">
   <title>COM Toolheads — Engineered Around the Mass</title>
   <style>
     :root {
@@ -36,6 +36,7 @@
     .brand-mark span { transform: skewX(8deg); }
     .nav-links { display: flex; align-items: center; gap: 30px; font-size: 13px; font-weight: 650; color: var(--muted); }
     .nav-links a:hover { color: var(--green); }
+    .nav-links .nav-weights { color: var(--green); white-space: nowrap; }
     .nav-github { color: var(--text) !important; border: 1px solid var(--line); padding: 10px 17px; }
     .nav-github:hover { border-color: var(--green); }
     .menu-toggle { display: none; border: 1px solid var(--line); background: var(--panel); color: var(--text); padding: 9px 14px; cursor: pointer; font-size: 13px; }
@@ -78,6 +79,8 @@
     .resource { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 35px; padding: 47px 0; }
     .resource h2 { font-size: clamp(31px, 3.7vw, 47px); }
     .resource p { color: var(--muted); max-width: 690px; margin: 12px 0 0; }
+    .weights-band { background: var(--panel); border-bottom: 1px solid var(--line); }
+    .weights-band .resource { border-left: 3px solid var(--green); padding-left: 27px; }
     .calc-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 65px; align-items: start; }
     .calculator p { color: var(--muted); margin: 19px 0 24px; max-width: 490px; }
     .formula { color: var(--green); background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--green); padding: 15px 17px; font: 13px/1.65 var(--mono); overflow-wrap: anywhere; }
@@ -105,6 +108,9 @@
       .hero-side { padding-left: 22px; }
       .calc-layout { gap: 32px; }
       .project { padding: 24px 19px; }
+      .nav { gap: 16px; }
+      .nav-links { gap: 15px; }
+      .nav-github { padding: 9px 10px; }
     }
     @media (max-width: 740px) {
       .wrap { width: calc(100% - 36px); }
@@ -125,6 +131,7 @@
       .resource, .calc-layout { grid-template-columns: 1fr; gap: 22px; }
       .resource { padding: 36px 0; }
       .resource .btn { justify-self: start; }
+      .weights-band .resource { padding-left: 16px; }
       .calc-panel { padding: 20px; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -142,6 +149,7 @@
       <nav class="nav-links" id="site-nav" aria-label="Main navigation">
         <a href="#collection">Collection</a>
         <a href="#cad">CAD Library</a>
+        <a class="nav-weights" href="weights.html">Verified Weights</a>
         <a href="#calculator">Calculator</a>
         <a class="nav-github" href="https://github.com/TheVoronModder" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
       </nav>
@@ -209,6 +217,17 @@
       </div>
     </section>
 
+    <section class="weights-band" id="weights" aria-labelledby="weights-title">
+      <div class="wrap resource">
+        <div>
+          <div class="eyebrow">COM component library</div>
+          <h2 id="weights-title">Known verified weights.</h2>
+          <p>Search hardware and COM component masses, create a custom build list with quantities, and calculate your estimated assembly weight. Download native Fusion models as they become available.</p>
+        </div>
+        <a class="btn btn-primary" href="weights.html">Open weight database <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
     <section class="section wrap calculator" id="calculator" aria-labelledby="calc-title">
       <div class="calc-layout">
         <div>
@@ -254,6 +273,7 @@
       <div class="footer-links">
         <a href="https://github.com/TheVoronModder" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://github.com/TheVoronModder/COM-Construct" target="_blank" rel="noopener noreferrer">COM-Construct</a>
+        <a href="weights.html">Verified Weights</a>
         <a href="#top">Back to top ↑</a>
       </div>
     </div>
