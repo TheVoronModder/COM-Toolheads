@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c1211">
-  <meta name="description" content="COM Toolheads — a collection of center-of-mass-focused 3D printer toolheads, CAD resources, component weights, and engineering tools by TheVoronModder.">
+  <meta name="description" content="COM Toolheads — a collection of center-of-mass-focused 3D printer toolheads, CAD resources, 3dp Part Picker, and engineering tools by TheVoronModder.">
   <title>COM Toolheads — Engineered Around the Mass</title>
   <style>
     :root {
@@ -37,7 +37,6 @@
     .nav-links { display: flex; align-items: center; gap: 30px; font-size: 13px; font-weight: 650; color: var(--muted); }
     .nav-links a:hover { color: var(--green); }
     .nav-links .nav-weights { color: var(--green); white-space: nowrap; }
-    .nav-links .nav-weights:hover { color: #a1f4c3; }
     .nav-github { color: var(--text) !important; border: 1px solid var(--line); padding: 10px 17px; }
     .nav-github:hover { border-color: var(--green); }
     .menu-toggle { display: none; border: 1px solid var(--line); background: var(--panel); color: var(--text); padding: 9px 14px; cursor: pointer; font-size: 13px; }
@@ -54,6 +53,7 @@
     .btn-primary { background: var(--green); color: #08140d; }
     .btn-primary:hover { background: #a1f4c3; }
     .btn-secondary { border-color: #506359; background: transparent; color: var(--text); }
+    .part-picker-btn { border-color: var(--green); color: var(--green); }
     .btn-secondary:hover { color: var(--green); border-color: var(--green); }
     .arrow { font-family: var(--mono); font-size: 17px; line-height: 1; }
     .hero-side { display: flex; flex-direction: column; align-self: stretch; justify-content: center; min-width: 0; border-left: 1px solid #3b5345; padding-left: 34px; }
@@ -80,31 +80,8 @@
     .resource { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 35px; padding: 47px 0; }
     .resource h2 { font-size: clamp(31px, 3.7vw, 47px); }
     .resource p { color: var(--muted); max-width: 690px; margin: 12px 0 0; }
-    .btn-weights { background: var(--deep-green); border-color: #527e64; color: var(--green); }
-    .btn-weights:hover { background: #204d32; border-color: var(--green); }
-    .weights-feature { background: #101b15; border-bottom: 1px solid var(--line); }
-    .weights-feature-inner { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: 52px; padding: 55px 0; }
-    .weights-content h2 { margin: 8px 0 15px; font-weight: 850; letter-spacing: -.055em; font-size: clamp(31px, 3.7vw, 47px); line-height: 1.1; }
-    .weights-content h2 span { color: var(--green); }
-    .weights-content p { color: var(--muted); font-size: 14px; max-width: 560px; margin: 0; }
-    .weights-benefits { margin: 17px 0 24px; padding: 0; list-style: none; }
-    .weights-benefits li { color: #c6d2ca; font-size: 13px; padding: 7px 0; display: flex; gap: 12px; }
-    .weights-benefits li::before { content: "/"; color: var(--green); font-family: var(--mono); font-weight: 800; }
-    .weights-preview { background: var(--panel); border: 1px solid #355941; border-top: 3px solid var(--green); padding: 23px; min-width: 0; }
-    .weights-preview-header { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
-    .weights-preview-header strong { display: block; margin-top: 5px; font-size: 15px; }
-    .preview-unit { color: var(--muted); font: 11px var(--mono); white-space: nowrap; }
-    .preview-row { display: grid; grid-template-columns: minmax(0,1fr) 45px 65px; gap: 10px; align-items: center; border-top: 1px solid var(--line); padding: 13px 0; font-size: 13px; }
-    .preview-qty { color: var(--muted); font-family: var(--mono); text-align: right; }
-    .preview-mass { font-family: var(--mono); text-align: right; color: var(--text); }
-    .preview-total { background: #132c1e; border: 1px solid #315941; padding: 15px 13px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-    .preview-total strong { font-size: 13px; }
-    .preview-total small { display: block; color: var(--muted); font-size: 11px; }
-    .preview-total > span { font: 800 29px/1.15 var(--mono); color: var(--green); white-space: nowrap; }
-    .preview-total > span small { display: inline; font-size: 14px; font-weight: 500; color: var(--green); }
-    .preview-note { color: var(--muted); font-size: 12px; margin: 13px 0 0; }
-    @media (max-width: 960px) { .weights-feature-inner { gap: 29px; } }
-    @media (max-width: 740px) { .weights-feature-inner { grid-template-columns: 1fr; padding: 36px 0; gap: 26px; } .weights-preview { padding: 17px; } }
+    .weights-band { background: var(--panel); border-bottom: 1px solid var(--line); }
+    .weights-band .resource { border-left: 3px solid var(--green); padding-left: 27px; }
     .calc-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 65px; align-items: start; }
     .calculator p { color: var(--muted); margin: 19px 0 24px; max-width: 490px; }
     .formula { color: var(--green); background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--green); padding: 15px 17px; font: 13px/1.65 var(--mono); overflow-wrap: anywhere; }
@@ -155,6 +132,7 @@
       .resource, .calc-layout { grid-template-columns: 1fr; gap: 22px; }
       .resource { padding: 36px 0; }
       .resource .btn { justify-self: start; }
+      .weights-band .resource { padding-left: 16px; }
       .calc-panel { padding: 20px; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -172,7 +150,7 @@
       <nav class="nav-links" id="site-nav" aria-label="Main navigation">
         <a href="#collection">Collection</a>
         <a href="#cad">CAD Library</a>
-        <a class="nav-weights" href="./weights.html">WEIGHTS <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="nav-weights" href="./weights.html">3dp Part Picker</a>
         <a href="#calculator">Calculator</a>
         <a class="nav-github" href="https://github.com/TheVoronModder" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
       </nav>
@@ -189,7 +167,7 @@
           <div class="hero-buttons">
             <a class="btn btn-primary" href="#collection">Explore the collection <span class="arrow" aria-hidden="true">↓</span></a>
             <a class="btn btn-secondary" href="https://github.com/TheVoronModder/COM-Construct" target="_blank" rel="noopener noreferrer">Browse CAD <span class="arrow" aria-hidden="true">↗</span></a>
-            <a class="btn btn-secondary btn-weights" href="./weights.html">Build your weight list <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-secondary part-picker-btn" href="./weights.html">3dp Part Picker <span class="arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
         <aside class="hero-side" aria-label="Design principles">
@@ -205,30 +183,14 @@
       </div>
     </section>
 
-    <section class="weights-feature" id="weights" aria-labelledby="weights-title">
-      <div class="wrap weights-feature-inner">
-        <div class="weights-content">
-          <div class="eyebrow">COM / WEIGHTS</div>
-          <h2 id="weights-title">Know the weight.<br><span>Before you build.</span></h2>
-          <p>Plan your next toolhead with a searchable library of component masses. Select the extruder, motor, hotend, fasteners and other hardware you need, adjust quantities, and see the total weight of your custom assembly update instantly.</p>
-          <ul class="weights-benefits">
-            <li>Build a custom component list with live mass totals</li>
-            <li>Download native Fusion component models when available</li>
-            <li>Export your selected parts as a BOM for your CAD workflow</li>
-          </ul>
-          <a class="btn btn-primary" href="./weights.html">Launch WEIGHTS <span class="arrow" aria-hidden="true">→</span></a>
+    <section class="weights-band" id="weights" aria-labelledby="weights-title">
+      <div class="wrap resource">
+        <div>
+          <div class="eyebrow">COM component library</div>
+          <h2 id="weights-title">3dp Part Picker</h2>
+          <p>Know the weight before you build. Search individually measured 3D printer hardware, select your parts and quantities, and see your assembly mass update instantly. Explore native Fusion component models and their previews where available, and export your own parts list for your CAD workflow.</p>
         </div>
-        <aside class="weights-preview" aria-label="Example of a build weight list">
-          <div class="weights-preview-header">
-            <div><div class="eyebrow">Example build list</div><strong>Component selection</strong></div>
-            <span class="preview-unit">MASS / g</span>
-          </div>
-          <div class="preview-row"><span>Backplate</span><span class="preview-qty">×1</span><span class="preview-mass">59.40</span></div>
-          <div class="preview-row"><span>Orbiter faceplate</span><span class="preview-qty">×1</span><span class="preview-mass">17.66</span></div>
-          <div class="preview-row"><span>Spacer</span><span class="preview-qty">×2</span><span class="preview-mass">3.08</span></div>
-          <div class="preview-total"><div><strong>Estimated total</strong><small>Based on the example components</small></div><span>80.14 <small>g</small></span></div>
-          <p class="preview-note">Illustrative selection using previously reported component masses.</p>
-        </aside>
+        <a class="btn btn-primary" href="./weights.html">Open 3dp Part Picker <span class="arrow" aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -268,7 +230,7 @@
       </div>
     </section>
 
-<section class="section wrap calculator" id="calculator" aria-labelledby="calc-title">
+    <section class="section wrap calculator" id="calculator" aria-labelledby="calc-title">
       <div class="calc-layout">
         <div>
           <div class="eyebrow">Engineering utility</div>
@@ -313,7 +275,7 @@
       <div class="footer-links">
         <a href="https://github.com/TheVoronModder" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://github.com/TheVoronModder/COM-Construct" target="_blank" rel="noopener noreferrer">COM-Construct</a>
-        <a href="./weights.html">WEIGHTS</a>
+        <a href="./weights.html">3dp Part Picker</a>
         <a href="#top">Back to top ↑</a>
       </div>
     </div>

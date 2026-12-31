@@ -1,7 +1,32 @@
-﻿id,component,category,mass_g,evidence,source_details,material,density_g_cm3,part_number,revision,fusion_file
-com-backplate,Backplate,Structural,59.40,reported,Previously reported; method not yet documented,,,,,
-com-orbiter-faceplate,Orbiter faceplate,Extruder,17.66,reported,Previously reported; method not yet documented,,,,,
-com-rapido-x-housing,Rapido X housing,Hotend,23.50,reported,Previously reported; method not yet documented,,,,,
-com-filamatrix-kyle,Filamatrix - Kyle,Extruder,5.94,reported,Previously reported; method not yet documented,,,,,
-com-spacer,Spacer,Hardware,1.54,reported,Previously reported; method not yet documented,,,,,
-com-o2-auto-tensioner,O2 Auto Tensioner,Extruder,3.45,reported,Previously reported; method not yet documented,,,,,
+﻿id,component,category,mass_g,evidence,source_details,material,density_g_cm3,part_number,revision,fusion_file,thumbnail_file
+ldo-tension-bolt-spring,LDO Tension Bolt Spring,LDO Extruder Parts,,pending,Mass not yet supplied.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO Hardware/LDO Thumb Tensioner Spring (Spring ONLY)/LDO Tension Spring.f3d,thumbnails/ldo-tension-bolt-spring.png
+ldo-orbiter-peek-sleeve,LDO Orbiter PEEK Sleeve,LDO Extruder Parts,0.53,measured,Physically measured by TheVoronModder.,PEEK,,,,COM Calculated Hardware/LDO Extruder Parts/LDO Orbiter Extruder Parts/LDO Orbiter PEEK Sleeve.f3d,thumbnails/ldo-orbiter-peek-sleeve.png
+ldo-orbiter-4mm-pin,LDO Orbiter 4mm Pin,LDO Extruder Parts,1.56,measured,Physically measured by TheVoronModder.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO Orbiter Extruder Parts/LDO Orbiter 4mm Pin.f3d,thumbnails/ldo-orbiter-4mm-pin.png
+ldo-orbiter-25-idler-gear,LDO Orbiter 2.5 Idler Gear,LDO Extruder Parts,4.96,measured,Physically measured by TheVoronModder.,,,,,,
+ldo-g2sa-injection-ring-gear,LDO G2SA Injection Ring Gear,LDO Extruder Parts,4.67,measured,Physically measured by TheVoronModder.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO G2SA Parts/Planetary Gear Set Parts/LDO G2SA Injection Ring Gear.f3d,thumbnails/ldo-g2sa-injection-ring-gear.png
+ldo-g2sa-injection-spur-gear,LDO G2SA Injection Spur Gear,LDO Extruder Parts,0.71,measured,Physically measured by TheVoronModder.,,,,,,
+ldo-g2sa-spider-gear,LDO G2SA Spider Gear,LDO Extruder Parts,8.33,measured,Physically measured by TheVoronModder.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO G2SA Parts/Planetary Gear Set Parts/LDO G2SA Spider Gear.f3d,thumbnails/ldo-g2sa-spider-gear.png
+ldo-36sth20-1004ahg,LDO NEMA 14 36STH20-1004AHG,LDO Motors,89.15,measured,Physically measured by TheVoronModder.,,,36STH20-1004AHG,,,
+ldo-42sth20-1004ash,LDO NEMA 17 42STH20-1004ASH (Sherpa HD) Super Slim HT,LDO Motors,120.73,measured,Physically measured by TheVoronModder.,,,42STH20-1004ASH,,,
+bondtech-hgx-main-filament-drive-gear,HGX Main Filament Drive Gear,Bondtech Extruder Parts,8.62,measured,Physically measured by TheVoronModder.,,,,,,
+bondtech-hgx-drive-gear,HGX Drive Gear,Bondtech Extruder Parts,6.73,measured,Physically measured by TheVoronModder.,,,,,,
+smr148-2rs,SMR148-2RS,Bearings,2.05,measured,Physically measured by TheVoronModder.,,,SMR148-2RS,,,
+smr115-2rs,SMR115-2RS,Bearings,1.45,measured,Physically measured by TheVoronModder.,,,SMR115-2RS,,,
+ecas-fitting,ECAS Fitting,ECAS,1.21,measured,Physically measured by TheVoronModder.,,,,,,
+tvm-ldo-g2sa-ring-spacer,TVM LDO G2SA Ring Spacer,TVM Extruder / Toolhead Parts,2.11,measured,Physically measured by TheVoronModder.,,,,,,
+btt-ebb36-gen-1,BTT EBB36 Gen 1,Toolhead Electronics,,pending,Mass not yet supplied.,,,,,,
+btt-ebb36-gen-2,BTT EBB36 Gen 2,Toolhead Electronics,13.72,measured,Physically measured by TheVoronModder.,,,,,,
+west3d-berserker-3010,West3D Berserker 3010 24V 3-Wire Fan,Fans,9.86,measured,Physically measured by TheVoronModder.,,,,,,
+gdstime-5015-sb-cut,GDSTime 5015 Stealthburner Fan (Cut for SB Toolhead),Fans,19.57,measured,Physically measured by TheVoronModder.,,,,,,
+monolith-belt-retention-clip,Monolith Belt Retention Clip,SLM Parts,7.32,measured,Physically measured by TheVoronModder.,,,,,,
+m3-heatset-insert-voron,M3 Heatset Insert (Voron Style),M3 Hardware,0.32,measured,Physically measured by TheVoronModder.,,,,,,
+shcs-m3x6,SHCS M3×6,M3 Hardware,0.69,measured,Physically measured by TheVoronModder.,,,,,,
+shcs-m3x8,SHCS M3×8,M3 Hardware,0.74,measured,Physically measured by TheVoronModder.,,,,,,
+shcs-m3x10,SHCS M3×10,M3 Hardware,0.82,measured,Physically measured by TheVoronModder.,,,,,,
+shcs-m3x12,SHCS M3×12,M3 Hardware,0.90,measured,Physically measured by TheVoronModder.,,,,,,
+shcs-m3x14,SHCS M3×14,M3 Hardware,1.02,measured,Physically measured by TheVoronModder.,,,,,,
+bhcs-m3x6,BHCS M3×6,M3 Hardware,0.50,measured,Physically measured by TheVoronModder.,,,,,,
+bhcs-m3x8,BHCS M3×8,M3 Hardware,0.57,measured,Physically measured by TheVoronModder.,,,,,,
+bhcs-m3x10,BHCS M3×10,M3 Hardware,0.63,measured,Physically measured by TheVoronModder.,,,,,,
+bhcs-m3x12,BHCS M3×12,M3 Hardware,0.69,measured,Physically measured by TheVoronModder.,,,,,,
+bhcs-m3x14,BHCS M3×14,M3 Hardware,0.79,measured,Physically measured by TheVoronModder.,,,,,,
