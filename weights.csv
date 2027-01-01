@@ -6,7 +6,7 @@ ldo-orbiter-25-idler-gear,LDO Orbiter 2.5 Idler Gear,LDO Extruder Parts,4.96,mea
 ldo-g2sa-injection-ring-gear,LDO G2SA Injection Ring Gear,LDO Extruder Parts,4.67,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO G2SA Parts/Planetary Gear Set Parts/LDO G2SA Injection Ring Gear.f3d,thumbnails/ldo-g2sa-injection-ring-gear.png,LDO,,,Verified,TVM,Scale
 ldo-g2sa-injection-spur-gear,LDO G2SA Injection Spur Gear,LDO Extruder Parts,0.71,measured,Scale verified by TVM.,,,,,,,LDO,,,Verified,TVM,Scale
 ldo-g2sa-spider-gear,LDO G2SA Spider Gear,LDO Extruder Parts,8.33,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO G2SA Parts/Planetary Gear Set Parts/LDO G2SA Spider Gear.f3d,thumbnails/ldo-g2sa-spider-gear.png,LDO,,,Verified,TVM,Scale
-ldo-36sth20-1004ahg,LDO NEMA 14 36STH20-1004AHG,LDO Motors,89.15,measured,Scale verified by TVM.,,,36STH20-1004AHG,,,,LDO,,,Verified,TVM,Scale
+ldo-36sth20-1004ahg,LDO NEMA 14 36STH20-1004AHG,LDO Motors,89.15,measured,Scale verified by TVM.,,,36STH20-1004AHG,,COM Calculated Hardware/Motors/LDO Nema 14 36STH20-1004AHG.f3d,thumbnails/ldo-36sth20-1004ahg.png,LDO,,,Verified,TVM,Scale
 ldo-42sth20-1004ash,LDO NEMA 17 42STH20-1004ASH (Sherpa HD) Super Slim HT,LDO Motors,120.73,measured,Scale verified by TVM.,,,42STH20-1004ASH,,,,LDO,,,Verified,TVM,Scale
 bondtech-hgx-main-filament-drive-gear,HGX Main Filament Drive Gear,Bondtech Extruder Parts,8.62,measured,Scale verified by TVM.,,,,,,,Bondtech,,,Verified,TVM,Scale
 bondtech-hgx-drive-gear,HGX Drive Gear,Bondtech Extruder Parts,6.73,measured,Scale verified by TVM.,,,,,,,Bondtech,,,Verified,TVM,Scale
@@ -18,8 +18,8 @@ btt-ebb36-gen-1,BTT EBB36 Gen 1,Toolhead Electronics,,pending,Measured mass not 
 btt-ebb36-gen-2,BTT EBB36 Gen 2,Toolhead Electronics,13.72,measured,Scale verified by TVM.,,,,,,,BTT,,,Verified,TVM,Scale
 west3d-berserker-3010,West3D Berserker 3010 24V 3-Wire Fan,Fans,9.86,measured,Scale verified by TVM.,,,,,,,West3D,,,Verified,TVM,Scale
 gdstime-5015-sb-cut,GDSTime 5015 Stealthburner Fan (Cut for SB Toolhead),Fans,19.57,measured,Scale verified by TVM.,,,,,,,GDSTime,,,Verified,TVM,Scale
-monolith-belt-retention-clip,Monolith Belt Retention Clip,SLM Parts,7.32,measured,Scale verified by TVM.,,,,,,,,,,Verified,TVM,Scale
-m3-heatset-insert-voron,M3 Heatset Insert (Voron Style),M3 Hardware,0.32,measured,Scale verified by TVM.,,,,,,,,Heatsets,M3,Verified,TVM,Scale
+monolith-belt-retention-clip,SLM Monolith Universal Belt Clamp,SLM Parts,7.32,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/SLM/SLM_Monolith_universal_belt_clamp.f3d,thumbnails/monolith-belt-retention-clip.png,,Belt Clamps,,Verified,TVM,Scale
+m3-heatset-insert-voron,M3 Heatset Insert (Voron Style),M3 Hardware,0.32,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/M3 Threaded Insert.f3d,thumbnails/m3-heatset-insert-voron.png,,Heatsets,M3,Verified,TVM,Scale
 shcs-m3x6,LDO m3x6 SHCS,M3 Hardware,0.69,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x6 SHCS.f3d,thumbnails/shcs-m3x6.png,LDO,SHCS,M3,Verified,TVM,Scale
 shcs-m3x8,LDO m3x8 SHCS,M3 Hardware,0.74,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x8 SHCS.f3d,thumbnails/shcs-m3x8.png,LDO,SHCS,M3,Verified,TVM,Scale
 shcs-m3x10,LDO m3x10 SHCS,M3 Hardware,0.82,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x10 SHCS.f3d,thumbnails/shcs-m3x10.png,LDO,SHCS,M3,Verified,TVM,Scale
@@ -35,10 +35,10 @@ shcs-m3x18,LDO m3x18 SHCS,M3 Hardware,1.05,measured,Scale verified by TVM.,,,,,C
 shcs-m3x20,LDO m3x20 SHCS,M3 Hardware,1.25,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x20 SHCS.f3d,thumbnails/shcs-m3x20.png,LDO,SHCS,M3,Verified,TVM,Scale
 shcs-m3x25,LDO m3x25 SHCS,M3 Hardware,1.50,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x25 SHCS.f3d,thumbnails/shcs-m3x25.png,LDO,SHCS,M3,Verified,TVM,Scale
 shcs-m3x30,LDO m3x30 SHCS,M3 Hardware,1.79,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x30 SHCS.f3d,thumbnails/shcs-m3x30.png,LDO,SHCS,M3,Verified,TVM,Scale
-shcs-m3x35,LDO m3x35 SHCS,M3 Hardware,2.01,measured,Scale verified by TVM.,,,,,,,LDO,SHCS,M3,Verified,TVM,Scale
+shcs-m3x35,LDO m3x35 SHCS,M3 Hardware,2.01,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x35 SHCS.f3d,thumbnails/shcs-m3x35.png,LDO,SHCS,M3,Verified,TVM,Scale
 shcs-m3x40,LDO m3x40 SHCS,M3 Hardware,2.19,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x40 SHCS.f3d,thumbnails/shcs-m3x40.png,LDO,SHCS,M3,Verified,TVM,Scale
-shcs-m3x45,LDO m3x45 SHCS,M3 Hardware,2.26,measured,Scale verified by TVM.,,,,,,,LDO,SHCS,M3,Verified,TVM,Scale
-shcs-m3x50,LDO m3x50 SHCS,M3 Hardware,2.54,measured,Scale verified by TVM.,,,,,,,LDO,SHCS,M3,Verified,TVM,Scale
+shcs-m3x45,LDO m3x45 SHCS,M3 Hardware,2.26,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x45 SHCS.f3d,thumbnails/shcs-m3x45.png,LDO,SHCS,M3,Verified,TVM,Scale
+shcs-m3x50,LDO m3x50 SHCS,M3 Hardware,2.54,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x50 SHCS.f3d,thumbnails/shcs-m3x50.png,LDO,SHCS,M3,Verified,TVM,Scale
 bhcs-m3x16,LDO m3x16 BHCS,M3 Hardware,0.91,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x16 BHCS.f3d,thumbnails/bhcs-m3x16.png,LDO,BHCS,M3,Verified,TVM,Scale
 bhcs-m3x18,LDO m3x18 BHCS,M3 Hardware,1.05,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x18 BHCS.f3d,thumbnails/bhcs-m3x18.png,LDO,BHCS,M3,Verified,TVM,Scale
 bhcs-m3x25,LDO m3x25 BHCS,M3 Hardware,1.26,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x25 BHCS.f3d,thumbnails/bhcs-m3x25.png,LDO,BHCS,M3,Verified,TVM,Scale
@@ -71,3 +71,6 @@ m5-2020-ritn,M5x2020 RITN,M5 Hardware,2.12,measured,Scale verified by TVM.,,,,,,
 m5-2020-ditn,M5x2020 DITN,M5 Hardware,0.97,measured,Scale verified by TVM.,,,,,,,,Nuts,M5,Verified,TVM,Scale
 ldo-orbiter-2-idler-gear,LDO Orbiter 2 Idler Gear,LDO Extruder Parts,,pending,Measured mass not yet supplied.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO Orbiter Extruder Parts/LDO Orbiter 2 Idler Gear.f3d,thumbnails/ldo-orbiter-2-idler-gear.png,LDO,,,Pending,,
 ldo-g2sa-31-tooth-spur-gear,31 tooth spur gear,LDO Extruder Parts,,pending,Measured mass not yet supplied.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO G2SA Parts/Planetary Gear Set Parts/31 tooth spur gear.f3d,thumbnails/ldo-g2sa-31-tooth-spur-gear.png,LDO,,,Pending,,
+rapido-2-uhf,Rapido 2 UHF,Hotends,46.9,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hotends/Rapido 2 UHF.f3d,thumbnails/rapido-2-uhf.png,,,,Verified,TVM,Scale
+rapido-x-uhf,Rapido X UHF,Hotends,48.464,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hotends/Rapido X UHF.f3d,thumbnails/rapido-x-uhf.png,,,,Verified,TVM,Scale
+triangle-lab-chc-xl-mze,Triangle Lab CHC XL MZE,Hotends,45.193,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hotends/Triangle Lab CHC XL MZE.f3d,thumbnails/triangle-lab-chc-xl-mze.png,Triangle Lab,,,Verified,TVM,Scale
