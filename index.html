@@ -140,6 +140,8 @@
       *, *::before, *::after { transition: none !important; }
       .btn:hover { transform: none; }
     }
+    .picker-actions { display: flex; flex-direction: column; gap: 10px; align-items: stretch; }
+    @media (max-width: 740px) { .picker-actions { flex-direction: row; flex-wrap: wrap; justify-content: flex-start; } }
   </style>
 </head>
 <body>
@@ -190,7 +192,10 @@
           <h2 id="weights-title">3dp Part Picker</h2>
           <p>Know the weight before you build. Search individually measured 3D printer hardware, select your parts and quantities, and see your assembly mass update instantly. Explore native Fusion component models and their previews where available, and export your own parts list for your CAD workflow.</p>
         </div>
-        <a class="btn btn-primary" href="./weights.html">Open 3dp Part Picker <span class="arrow" aria-hidden="true">→</span></a>
+        <div class="picker-actions">
+          <a class="btn btn-primary" href="./weights.html">Open 3dp Part Picker <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-secondary part-picker-btn" href="https://github.com/TheVoronModder/COM-Toolheads/releases/tag/v0.1.5" target="_blank" rel="noopener noreferrer">Download Fusion add-in <span class="arrow" aria-hidden="true">&#8599;</span></a>
+        </div>
       </div>
     </section>
 
@@ -226,7 +231,7 @@
           <h2 id="cad-title">CAD. Lots of CAD.</h2>
           <p>Explore the component repository for your own toolhead projects and CAD assemblies. Use COM-Construct with your preferred modeling workflow.</p><p><strong style="color:var(--text)">Made possible by the community.</strong> COM-Construct would not be possible without <a href="https://github.com/PrintersForAnts/Voron-Construct" target="_blank" rel="noopener noreferrer" style="color:var(--green);font-weight:700;text-decoration:underline">HARTK’s Voron-Construct</a> and <a href="https://github.com/MapleLeafMakers/VoronConstruct360" target="_blank" rel="noopener noreferrer" style="color:var(--green);font-weight:700;text-decoration:underline">Maple Leaf Makers’ VoronConstruct360</a> add-in for Fusion 360. Thank you both for your contributions to the open-source 3D printing community.</p>
         </div>
-        <a class="btn btn-primary" href="https://github.com/TheVoronModder/COM-Construct" target="_blank" rel="noopener noreferrer">Open COM-Construct <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="btn btn-primary" href="./weights.html">Open COM-Construct <span class="arrow" aria-hidden="true">↗</span></a>
       </div>
     </section>
 
