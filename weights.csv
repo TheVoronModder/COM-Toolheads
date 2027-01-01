@@ -2,22 +2,12 @@
 ldo-tension-bolt-spring,LDO Tension Bolt Spring,LDO Extruder Parts,,pending,Measured mass not yet supplied.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO Hardware/LDO Thumb Tensioner Spring (Spring ONLY)/LDO Tension Spring.f3d,thumbnails/ldo-tension-bolt-spring.png,LDO,,,Pending,,
 ldo-orbiter-peek-sleeve,LDO Orbiter PEEK Sleeve,LDO Extruder Parts,0.53,measured,Scale verified by TVM.,PEEK,,,,COM Calculated Hardware/LDO Extruder Parts/LDO Orbiter Extruder Parts/LDO Orbiter PEEK Sleeve.f3d,thumbnails/ldo-orbiter-peek-sleeve.png,LDO,,,Verified,TVM,Scale
 ldo-orbiter-4mm-pin,LDO Orbiter 4mm Pin,LDO Extruder Parts,1.56,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO Orbiter Extruder Parts/LDO Orbiter 4mm Pin.f3d,thumbnails/ldo-orbiter-4mm-pin.png,LDO,,,Verified,TVM,Scale
-ldo-orbiter-25-idler-gear,LDO Orbiter 2.5 Idler Gear,LDO Extruder Parts,4.96,measured,Scale verified by TVM.,,,,,,,LDO,,,Verified,TVM,Scale
 ldo-g2sa-injection-ring-gear,LDO G2SA Injection Ring Gear,LDO Extruder Parts,4.67,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO G2SA Parts/Planetary Gear Set Parts/LDO G2SA Injection Ring Gear.f3d,thumbnails/ldo-g2sa-injection-ring-gear.png,LDO,,,Verified,TVM,Scale
-ldo-g2sa-injection-spur-gear,LDO G2SA Injection Spur Gear,LDO Extruder Parts,0.71,measured,Scale verified by TVM.,,,,,,,LDO,,,Verified,TVM,Scale
+ldo-g2sa-injection-spur-gear,LDO G2SA 31 tooth spur gear,LDO Extruder Parts,0.71,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO G2SA Parts/Planetary Gear Set Parts/LDO G2SA 31 tooth spur gear.f3d,thumbnails/ldo-g2sa-31-tooth-spur-gear.png,LDO,,,Verified,TVM,Scale
 ldo-g2sa-spider-gear,LDO G2SA Spider Gear,LDO Extruder Parts,8.33,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO G2SA Parts/Planetary Gear Set Parts/LDO G2SA Spider Gear.f3d,thumbnails/ldo-g2sa-spider-gear.png,LDO,,,Verified,TVM,Scale
 ldo-36sth20-1004ahg,LDO NEMA 14 36STH20-1004AHG,LDO Motors,89.15,measured,Scale verified by TVM.,,,36STH20-1004AHG,,COM Calculated Hardware/Motors/LDO Nema 14 36STH20-1004AHG.f3d,thumbnails/ldo-36sth20-1004ahg.png,LDO,,,Verified,TVM,Scale
-ldo-42sth20-1004ash,LDO NEMA 17 42STH20-1004ASH (Sherpa HD) Super Slim HT,LDO Motors,120.73,measured,Scale verified by TVM.,,,42STH20-1004ASH,,,,LDO,,,Verified,TVM,Scale
-bondtech-hgx-main-filament-drive-gear,HGX Main Filament Drive Gear,Bondtech Extruder Parts,8.62,measured,Scale verified by TVM.,,,,,,,Bondtech,,,Verified,TVM,Scale
-bondtech-hgx-drive-gear,HGX Drive Gear,Bondtech Extruder Parts,6.73,measured,Scale verified by TVM.,,,,,,,Bondtech,,,Verified,TVM,Scale
 smr148-2rs,SMR148-2RS,Bearings,2.05,measured,Scale verified by TVM.,,,SMR148-2RS,,COM Calculated Hardware/Bearings/SMR148-2RS.f3d,thumbnails/smr148-2rs.png,,,,Verified,TVM,Scale
 smr115-2rs,SMR115-2RS,Bearings,1.45,measured,Scale verified by TVM.,,,SMR115-2RS,,COM Calculated Hardware/Bearings/SMR115-2RS.f3d,thumbnails/smr115-2rs.png,,,,Verified,TVM,Scale
-ecas-fitting,ECAS Fitting,ECAS,1.21,measured,Scale verified by TVM.,,,,,,,,,,Verified,TVM,Scale
-tvm-ldo-g2sa-ring-spacer,TVM LDO G2SA Ring Spacer,TVM Extruder / Toolhead Parts,2.11,measured,Scale verified by TVM.,,,,,,,TVM,,,Verified,TVM,Scale
-btt-ebb36-gen-1,BTT EBB36 Gen 1,Toolhead Electronics,,pending,Measured mass not yet supplied.,,,,,,,BTT,,,Pending,,
-btt-ebb36-gen-2,BTT EBB36 Gen 2,Toolhead Electronics,13.72,measured,Scale verified by TVM.,,,,,,,BTT,,,Verified,TVM,Scale
-west3d-berserker-3010,West3D Berserker 3010 24V 3-Wire Fan,Fans,9.86,measured,Scale verified by TVM.,,,,,,,West3D,,,Verified,TVM,Scale
-gdstime-5015-sb-cut,GDSTime 5015 Stealthburner Fan (Cut for SB Toolhead),Fans,19.57,measured,Scale verified by TVM.,,,,,,,GDSTime,,,Verified,TVM,Scale
 monolith-belt-retention-clip,SLM Monolith Universal Belt Clamp,SLM Parts,7.32,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/SLM/SLM_Monolith_universal_belt_clamp.f3d,thumbnails/monolith-belt-retention-clip.png,,Belt Clamps,,Verified,TVM,Scale
 m3-heatset-insert-voron,M3 Heatset Insert (Voron Style),M3 Hardware,0.32,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/M3 Threaded Insert.f3d,thumbnails/m3-heatset-insert-voron.png,,Heatsets,M3,Verified,TVM,Scale
 shcs-m3x6,LDO m3x6 SHCS,M3 Hardware,0.69,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m3/LDO m3x6 SHCS.f3d,thumbnails/shcs-m3x6.png,LDO,SHCS,M3,Verified,TVM,Scale
@@ -65,12 +55,7 @@ ldo-m5-brass-bearing-spacer,LDO m5 Brass Bearing Spacer,M5 Hardware,0.21,measure
 monolith-m5-05mm-shim,Monolith m5 .5mm Thick Spacer,M5 Hardware,0.19,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m5/Monolith m5 .5mm Thick Spacer.f3d,thumbnails/monolith-m5-05mm-shim.png,,Shims,M5,Verified,TVM,Scale
 monolith-m5-1mm-shim,Monolith m5 1mm Thick Spacer,M5 Hardware,0.46,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m5/Monolith m5 1mm Thick Spacer.f3d,thumbnails/monolith-m5-1mm-shim.png,,Shims,M5,Verified,TVM,Scale
 monolith-m5-8mm-spacer,Monolith m5 8mm Long Spacer,M5 Hardware,0.89,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hardware/LDO Hardware/m5/Monolith m5 8mm Long Spacer.f3d,thumbnails/monolith-m5-8mm-spacer.png,McMaster-Carr,Spacers,M5,Verified,TVM,Scale
-m3-thread-spacer-20mm,M3 Thread Spacer (20mm Long),M3 Hardware,0.75,measured,Scale verified by TVM.,,,,,,,,Spacers,M3,Verified,TVM,Scale
-m3-threaded-ball,M3 Threaded Ball,M3 Hardware,3.21,measured,Scale verified by TVM.,,,,,,,,Other Hardware,M3,Verified,TVM,Scale
-m5-2020-ritn,M5x2020 RITN,M5 Hardware,2.12,measured,Scale verified by TVM.,,,,,,,,Nuts,M5,Verified,TVM,Scale
-m5-2020-ditn,M5x2020 DITN,M5 Hardware,0.97,measured,Scale verified by TVM.,,,,,,,,Nuts,M5,Verified,TVM,Scale
 ldo-orbiter-2-idler-gear,LDO Orbiter 2 Idler Gear,LDO Extruder Parts,,pending,Measured mass not yet supplied.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO Orbiter Extruder Parts/LDO Orbiter 2 Idler Gear.f3d,thumbnails/ldo-orbiter-2-idler-gear.png,LDO,,,Pending,,
-ldo-g2sa-31-tooth-spur-gear,31 tooth spur gear,LDO Extruder Parts,,pending,Measured mass not yet supplied.,,,,,COM Calculated Hardware/LDO Extruder Parts/LDO G2SA Parts/Planetary Gear Set Parts/31 tooth spur gear.f3d,thumbnails/ldo-g2sa-31-tooth-spur-gear.png,LDO,,,Pending,,
 rapido-2-uhf,Rapido 2 UHF,Hotends,46.9,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hotends/Rapido 2 UHF.f3d,thumbnails/rapido-2-uhf.png,,,,Verified,TVM,Scale
 rapido-x-uhf,Rapido X UHF,Hotends,48.464,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hotends/Rapido X UHF.f3d,thumbnails/rapido-x-uhf.png,,,,Verified,TVM,Scale
 triangle-lab-chc-xl-mze,Triangle Lab CHC XL MZE,Hotends,45.193,measured,Scale verified by TVM.,,,,,COM Calculated Hardware/Hotends/Triangle Lab CHC XL MZE.f3d,thumbnails/triangle-lab-chc-xl-mze.png,Triangle Lab,,,Verified,TVM,Scale
