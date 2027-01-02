@@ -11,7 +11,7 @@ Businesses are welcome to collaborate with us. If you want to use the newly cove
 **Effective date:** 1/1/2027  
 **First covered version or revision:** v0.1.6
 **Commercial inquiries:** thevoronmodder@gmail.com  
-**Copyright:** (c) 2027 N**erg D**igns LLC. All rights reserved except as expressly granted below or by separate applicable licenses and law.
+**Copyright:** (c) 2027 N. D. LLC. All rights reserved except as expressly granted below or by separate applicable licenses and law.
 
 ### 1. Scope and existing rights
 
