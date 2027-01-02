@@ -1,5 +1,5 @@
 # COM-Construct & 3DP Part Picker
-## Community First License — Version 1.0 (proposed)
+## Community First License — Version 1.0
 
 ### Our community comes first
 
